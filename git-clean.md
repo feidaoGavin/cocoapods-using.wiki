@@ -1,4 +1,4 @@
-cocoapods私有库push .podspec文件操作时the repo ... is not clean解决方法
+##cocoapods私有库push .podspec文件操作时the repo ... is not clean解决方法
 
 报错,the repo xxx is not clean，于是cd 到xxx目录下，
 $ git status
@@ -9,3 +9,6 @@ $ git clean [参数] //-n 显示将要删除的文件和目录 -f 删除文件 -
 eg:
  cd ~/.cocoapods/repos/VofficeRepo，
  git clean -f
+
+###较好的解决方案：
+$ pod repo update MyRepo
